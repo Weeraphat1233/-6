@@ -1,0 +1,14 @@
+import tkinter as tk
+from tkinter import messagebox
+
+def show_info():
+    messagebox.showinfo("ข้อมูลนักเรียน",
+                        "ชื่อ : วีรภัฏ หุณฑะสิริ\nชั้น : ม.5/8\nเลขที่ : 25")
+
+root = tk.Tk()
+root.title("โปรแกรมแสดงข้อมูล")
+
+button = tk.Button(root, text="แสดงข้อมูล", command=show_info, font=("TH Sarabun New", 16))
+button.pack(padx=20, pady=20)
+
+root.mainloop()
